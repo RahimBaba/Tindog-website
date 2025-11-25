@@ -1,0 +1,190 @@
+body{
+  font-family: "Montserrat";
+}
+
+#title{
+  background-color: #ff4c68;
+  color: #fff;
+
+}
+.container-fluid{
+  padding: 3% 17% 7%;
+}
+h1{
+  font-family: "Montserrat-black";
+  font-weight: 900;
+  font-size: 4rem;
+  line-height: 1.5;
+}
+
+h2{
+  font-family:  "Montserrat-bold";
+  font-size: 3rem;
+  line-height: 1.5;
+}
+
+h3{
+  font-family: "Montserrat-bold";
+}
+
+p{
+  color: #8f8f8f;
+}
+.navbar{
+  padding: 0 0 4.5rem;
+}
+
+.navbar-brand{
+  font-family: "Ubuntu";
+  font-weight: bold;
+  font-size: 2.5rem;
+
+}
+.nav-item{
+  padding: 0 18px;
+}
+
+.nav-link{
+  font-family: "Montserrat-light";
+  font-size: 1.2rem;
+}
+
+.download-button{
+  margin: 5% 3% 5% 0;
+}
+
+.title-image{
+  width: 60%;
+  transform: rotate(28deg);
+  position: absolute;
+  right: 30%;
+}
+
+#features{
+  padding: 7% 15%;
+  background-color: #fff;
+  position: relative;
+}
+
+.features-box{
+  text-align: center;
+  padding: 5%;
+}
+
+.check-img{
+  color: #ef8172;
+  width: 20%;
+  padding: 5% 0;
+}
+
+
+.bullseye{
+  color: #ef8172;
+  width: 20%;
+  padding: 5% 0;
+}
+
+.heart{
+  color: #ef8172;
+  width: 20%;
+  padding: 5% 0;
+}
+
+#testimonials{
+
+  text-align: center;
+  background-color: #ef8172;
+  color: #fff;
+
+}
+
+.carousel-item{
+  padding: 7% 15%;
+}
+
+.dog{
+  width: 10%;
+  border-radius: 100%;
+}
+
+.testimonial-image{
+  width: 10%;
+  border-radius: 100%;
+}
+
+#press{
+  padding: 3%;
+  text-align: center;
+  background-color: #ef8172;
+
+}
+.press-logo{
+  width: 15%;
+  margin: 20px 20px 50px ;
+}
+
+#pricing{
+  padding: 100px;
+  text-align: center;
+
+}
+
+.piicing-col {
+  padding: 3% 2%;
+}
+
+@media (max-width:1028px) {
+
+  #title{
+    text-align: center;
+  }
+  .title-image{
+    position:static;
+    transform:rotate(0);
+
+  }
+}
+
+.cat-o{
+  background-color: #ff4c68;
+  color: #fff;
+  text-align: center;
+  height: 400px;
+  padding: 7% 15%;
+}
+h3{
+  font-family: "Montserrat-black";
+  font-weight: 900;
+  font-size: 3rem;
+  line-height: 1.5;
+}
+
+#footer{
+  text-align: center;
+}
+
+.foot{
+  padding: 8%;
+  color: #8f8f8f;
+
+}
+
+.img{
+  margin-bottom: 1%;
+}
+.fb{
+  width: 19px;
+  margin: 8px;
+}
+.in{
+  width: 19px;
+  margin: 8px;
+}
+.tw{
+  width: 19px;
+  margin: 8px;
+}
+.em{
+  width: 19px;
+  margin: 8px;
+}
